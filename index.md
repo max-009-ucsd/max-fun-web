@@ -27,6 +27,9 @@
 print 'this is a code block'
 ```
 
-[Link](https://ucsd-cse29.github.io/fa26-clone/week10/index.html)
+---
+[This link is very fun](https://ucsd-cse29.github.io/fa26-clone/week10/index.html)
+
+---
 
 ![Image](https://cdn.kpbs.org/dims4/default/41162cd/2147483647/strip/true/crop/2100x1293+0+56/resize/880x542!/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2Fimg%2Fphotos%2F2010%2F01%2F04%2Fgeisel-hr.jpg)
