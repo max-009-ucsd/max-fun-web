@@ -27,4 +27,6 @@
 print 'this is a code block'
 ```
 
-[Link]https://ucsd-cse29.github.io/fa26-clone/week10/index.html
+[Link](https://ucsd-cse29.github.io/fa26-clone/week10/index.html)
+
+![Image](https://today.ucsd.edu/story/uc-regents-approve-new-school-of-computing-information-and-data-sciences-at-uc-san-diego)
